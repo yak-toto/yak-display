@@ -53,6 +53,18 @@
       "matchManagers": ["custom.regex"],
       "matchPackageNames": ["yak-server"],
       "minimumReleaseAge": null
+    },
+    {
+      "description": "astral/setup-uv 'version' input only accepts a plain tag: no digest pinning",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["ghcr.io/astral-sh/uv"],
+      "pinDigests": false
+    },
+    {
+      "description": "zizmor-action 'version' input only accepts a plain tag: no digest pinning",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["ghcr.io/zizmorcore/zizmor"],
+      "pinDigests": false
     }
   ]
 }
