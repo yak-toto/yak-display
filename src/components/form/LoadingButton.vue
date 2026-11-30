@@ -32,6 +32,11 @@ defineProps<{
   transition: all 0.2s ease;
 }
 
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .button:hover:not(:disabled) {
   background-color: #2c2c2c;
   transform: translateY(-1px);
@@ -41,10 +46,5 @@ defineProps<{
 .button:active:not(:disabled) {
   transform: translateY(0);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
-
-.button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
 }
 </style>

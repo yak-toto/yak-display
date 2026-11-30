@@ -71,6 +71,11 @@ const handleClick = async () => {
   transition: all 0.2s ease;
 }
 
+.status-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .status-button:hover:not(:disabled) {
   background-color: #2c2c2c;
   transform: translateY(-1px);
@@ -80,11 +85,6 @@ const handleClick = async () => {
 .status-button:active:not(:disabled) {
   transform: translateY(0);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
-
-.status-button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
 }
 
 .status-button.button-success {

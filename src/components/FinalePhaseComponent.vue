@@ -395,13 +395,13 @@ getFinalePhase();
   transition: background-color 0.15s ease;
 }
 
-.nav-btn:hover:not(:disabled) {
-  background-color: #f7f6f3;
-}
-
 .nav-btn:disabled {
   opacity: 0.3;
   cursor: default;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background-color: #f7f6f3;
 }
 
 /* ── Bracket columns ── */
