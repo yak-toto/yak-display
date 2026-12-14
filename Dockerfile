@@ -17,7 +17,7 @@ RUN bun run build
 # ===========================
 # 2️⃣ Runtime Stage (nginx)
 # ===========================
-FROM nginx:1.31.11-alpine3.24@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e
+FROM nginx:1.31.11-alpine3.24@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 
 LABEL org.opencontainers.image.source=https://github.com/yak-toto/yak-display
 
